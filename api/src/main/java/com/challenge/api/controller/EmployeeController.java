@@ -20,7 +20,10 @@ public class EmployeeController {
      * @return One or more Employees.
      */
     public List<Employee> getAllEmployees() {
+
+
         throw new ResponseStatusException(HttpStatus.NOT_IMPLEMENTED);
+        return employees;
     }
 
     /**
